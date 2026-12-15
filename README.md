@@ -4,6 +4,8 @@
 
 [Get CoMaker on Superhive](https://superhivemarket.com/products/comaker-ai-render-engine?utm_source=github&utm_medium=readme&utm_campaign=comaker_beta) (Beta, one-time purchase)
 
+[Watch the 74-second demo](video/CoMaker_demo_social.mp4)
+
 ![Blockout to finished render](images/blockout-to-render.png)
 
 ## What it does
